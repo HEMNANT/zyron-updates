@@ -3,9 +3,9 @@
   <channel>
     <title>Zyron POS</title>
     <item>
-      <title>Version 1.1.9</title>
-      <pubDate>Sat, 28 Nov 2026 16:50:52 GMT</pubDate>
-      <enclosure url="https://github.com/HEMNANT/zyron-updates/releases/download/v1.1.9.1/ZyronSetup.exe" sparkle:os="windows" sparkle:version="1.1.9+1" sparkle:shortVersionString="1.1.9" sparkle:installerArguments="/SILENT /SP- /NOCANCEL" sparkle:dsaSignature="MD0CHQDFmaR0ZLCA86t/n0NlA07svZapI91DEZf+XvdsAhwkl7ZVCqwPyehFfD+BSyTlXW1yMhba+carb/jh" length="56320947" type="application/octet-stream" />
+      <title>Version 1.2.0</title>
+      <pubDate>Sat, 05 Dec 2026 11:57:01 GMT</pubDate>
+      <enclosure url="https://github.com/HEMNANT/zyron-updates/releases/download/v1.2.0.1/ZyronSetup.exe" sparkle:os="windows" sparkle:version="1.2.0+1" sparkle:shortVersionString="1.2.0" sparkle:installerArguments="/SILENT /SP- /NOCANCEL" sparkle:dsaSignature="MDwCHFxV8tN7boEUiRIglPA/4OvCFa7pyBulH5x8g60CHEeY23aa/PHSByBGLkLen2kqq0yCw9ulr4nOhz0=" length="57299443" type="application/octet-stream" />
     </item>
   </channel>
 </rss>
